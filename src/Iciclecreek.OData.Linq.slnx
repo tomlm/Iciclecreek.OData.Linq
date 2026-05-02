@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="../README.md" />
+  </Folder>
+  <Project Path="Iciclecreek.OData.Linq.Tests/Iciclecreek.OData.Linq.Tests.csproj" />
+  <Project Path="Iciclecreek.OData.Linq/Iciclecreek.OData.Linq.csproj" />
+</Solution>
