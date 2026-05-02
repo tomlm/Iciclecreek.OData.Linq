@@ -24,8 +24,9 @@
     <RootNamespace>Iciclecreek.OData.Linq</RootNamespace>
     <ContentTargetFolders>content</ContentTargetFolders>
     <IncludeSymbols>true</IncludeSymbols>
-    <SymbolPackageFormat>snupkg</SymbolPackageFormat>  
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <PackageTags>Linq OData</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
