@@ -159,7 +159,7 @@ internal sealed class ODataFilterParser
 
             case TokenKind.DecimalLiteral:
                 Advance();
-                if (decimal.TryParse(token.Text, System.Globalization.CultureInfo.InvariantCulture, out var decVal))
+                if (decimal.TryParse(token.Text, System.Globalization.NumberStyles.Number, System.Globalization.CultureInfo.InvariantCulture, out var decVal))
                     return new ConstantNode(decVal, typeof(decimal));
                 throw new ODataParseException($"Invalid decimal literal '{token.Text}'.", token.Position, token.Text);
 
